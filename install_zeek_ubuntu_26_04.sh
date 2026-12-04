@@ -119,8 +119,8 @@ redef record HTTP::Info += {
 };
 EOF
 
-# Keep logs for 30 days (set BEFORE deploy so it takes effect)
-sed -i 's/^LogExpireInterval = .*/LogExpireInterval = 30 day/' "${ZEEK_HOME}/etc/zeekctl.cfg"
+# Keep logs for 50 days (set BEFORE deploy so it takes effect)
+sed -i 's/^LogExpireInterval = .*/LogExpireInterval = 50 day/' "${ZEEK_HOME}/etc/zeekctl.cfg"
 
 "${ZEEK_HOME}/bin/zeekctl" check
 "${ZEEK_HOME}/bin/zeekctl" deploy
